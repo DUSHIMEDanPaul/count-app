@@ -1,0 +1,22 @@
+.count-container{
+  align-items: center;
+  justify-content:center;
+  display:flex;
+  flex-direction:row
+}
+.increase-button{
+  background-color:aqua;
+  font-size: 1rem;
+  margin-top:100px;
+  cursor:pointer;
+}
+.decrease-button{
+  background-color:brown;
+  font-size:1rem;
+  margin-top:100px;
+  cursor:pointer;
+}
+#display{
+  font-size: 2rem; 
+  justify-self:center;
+}
